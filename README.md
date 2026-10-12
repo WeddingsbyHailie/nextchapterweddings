@@ -1,92 +1,25 @@
-# The Next Chapter Weddings: step-by-step guide
+# Updated website: About page and placeholder photos
 
-## Included
-Home, Services, and Contact are separate pages. Cream, warm brown, and muted blue styling follows your references. Your supplied mission text is included with light punctuation cleanup. Service packages are editable examples, not confirmed offerings. No copied logos or stock photos are included; the homepage uses a typography panel with support for your own photo.
+This package updates the original starter. It does not include any edits you may have made independently in your GitHub repository. Back up your existing files first, especially site-content.js, and copy your real contact details/prices into the new version before replacing it.
 
-## Important
-This is website code, not an already published site. Add your real contact details, service area, package scope, and prices before launch. The contact form PREPARES AN EMAIL DRAFT. It does not automatically send email, store inquiries, take payments, or reserve dates. Visitors must send the draft from their email app. A copy fallback is included. Direct submission would require a separate form service/backend. No analytics or third-party fonts are included.
+## Apply this update with GitHub Desktop
+1. Extract this ZIP to a separate folder.
+2. In GitHub Desktop select nextchapterweddings and click Show in Explorer.
+3. Back up the current repository files outside the repository folder.
+4. Copy the extracted files and images folder into the repository folder. Replace matching files. Do not replace or delete the hidden .git folder.
+5. Double-click index.html to preview. Check Home, Services, About and Contact.
+6. Edit site-content.js to restore your real business details and prices. Edit about.paragraphs to introduce yourself. No credentials, years of experience or testimonials have been invented.
+7. In GitHub Desktop commit with summary Add About page and wedding photos, then Push origin.
+8. Check your Pages deployment and refresh your website after it succeeds.
 
-GitHub Pages restricts using its hosting to run an online business or a site primarily facilitating commercial transactions. Keep the code on GitHub and publish this business website using Cloudflare Pages instead. Cloudflare static asset requests are free on free and paid plans. Domain registration and domain-based email are separate services. Review current provider terms before launch.
+## Editing
+Most text, prices, About copy and photo paths are in site-content.js. Keep quotes, commas and brackets intact. Colors are at the top of styles.css. Some supporting headings are in the HTML files. No AI is needed to edit these files.
 
-## 1. Preview on Windows
-Download the ZIP, right-click it, and choose Extract All. Open the extracted folder and double-click index.html. Do not open the HTML inside the ZIP. Navigate between Home, Services, and Contact.
+## Photos
+Four local JPGs are included in images. These are AI-generated decorative placeholders, not real event portfolio photos. Each page displays a short disclosure. Replace the photos with images you own or have permission to use; update photo paths and accurate alt descriptions. Remove or change the AI disclosure only when it no longer describes the image.
 
-## 2. Edit your content without AI
-Open site-content.js in Notepad or a code editor. Keep quotes, commas, and brackets intact. Save as UTF-8, without adding a .txt extension.
-- businessName: business name.
-- serviceArea: replace the placeholder with your actual area.
-- email: enter your real business email inside the empty quotes. Until then, email sending is disabled.
-- phone: optional; leave empty to hide.
-- instagram: optional full HTTPS profile link; leave empty to hide.
-- hero: heading, description, optional photo path and photo description.
-- mission.paragraphs: mission text.
-- servicesIntro: replace the sample-package notice with your final introduction.
-- packages: names, prices, descriptions, inclusions, and notes.
-- contactIntro and footerNote: contact introduction and footer text.
+## Contact
+The inquiry form prepares an email draft; it does not send messages automatically or store submissions. Add your actual email, then test sending from your email app. Blank email intentionally disables the Open email app action.
 
-For example, replace `"price": "Pricing coming soon"` with `"price": "Starting at $1,500"`. This is an editing example, NOT a recommended price. Confirm coverage hours, staffing, meetings, travel, rehearsal support, setup/teardown, and exclusions before advertising inclusions. Replace sample package notes with your real details or empty strings.
-
-Most content is centralized, but short navigation labels and some supporting headings are in the HTML files. This is straightforward file editing, not a visual drag-and-drop editor.
-
-## 3. Edit colors
-Open styles.css. Change the hexadecimal values in the :root block at the top:
---cream: page background; --paper: panels; --brown: headings/buttons; --blue: mission section; --white: cards/form; --line: borders; --muted: supporting text.
-
-## 4. Add a photo
-Create an images folder beside index.html. Add a photo you own or have permission to use, named wedding.jpg. Set hero.photo in site-content.js to `images/wedding.jpg` and set hero.photoAlt to an accurate description. Upload the images folder too. Capitalization must match. If the image cannot load, the typography panel remains.
-
-## 5. Upload to GitHub
-1. Sign in and create a repository named next-chapter-weddings.
-2. Choose public if you are comfortable sharing the website source. Never include passwords, private contracts, client information, or API secrets.
-3. Use Add file > Upload files (an empty repository may show an uploading an existing file link).
-4. Upload the EXTRACTED files, not the ZIP. index.html must be at the repository root, not inside an extra folder.
-5. Commit to main. README.md can stay as your guide.
-
-## 6. Publish free static hosting with Cloudflare Pages
-1. Create/sign in to Cloudflare and choose its free option for this static site.
-2. Go to Workers & Pages > Create application > Pages.
-3. Choose Import an existing Git repository and connect GitHub.
-4. Grant access to only this repository if possible.
-5. Select next-chapter-weddings > Begin setup.
-6. Production branch: main. Framework preset: None.
-7. Build command: `exit 0`.
-8. Build output directory: `.` (the repository root containing index.html). Leave root directory at the repository root.
-9. Save and deploy. Open the project address shown in the dashboard.
-10. Test all three pages on a computer and phone.
-Dashboard wording can change; see the official static HTML guide below.
-
-## 7. Connect your purchased domain
-1. Purchase your chosen domain; availability has not been checked.
-2. Open your Cloudflare Pages project > Custom domains > Set up a domain.
-3. Enter your domain and follow the displayed steps.
-4. For a root domain, add it to the same Cloudflare account and change registrar nameservers to the EXACT Cloudflare nameservers assigned to your domain. Do not copy someone else's nameservers.
-5. Preserve existing DNS records, especially email MX/TXT records, before changing nameservers.
-6. For a www subdomain without changing nameservers, add the subdomain in the Pages dashboard FIRST, then add the CNAME at your DNS provider pointing to the exact project hostname Cloudflare supplies.
-7. Confirm domain activation and HTTPS. Test your advertised domain and any www variant you configure.
-Do not use GitHub Pages DNS records for Cloudflare hosting.
-
-## 8. Make future edits without AI
-Open site-content.js in your GitHub repository, click the pencil/Edit button, change text/prices, and commit to main. Cloudflare automatically deploys repository changes. Check deployment success, then refresh the live site. Use Ctrl+F5 if needed. Keep a backup. For safer changes, edit a separate branch, inspect its Cloudflare preview, then merge into main. Restore a previous version through GitHub history if a change breaks the site.
-
-## 9. Before launch
-Replace all placeholders and sample disclaimers. Confirm prices and inclusions. Add your real email. Prepare a test inquiry, send it from your email app, and confirm receipt. Test copy fallback, package links, phone layout, and HTTPS. Use only permitted photos. If adding analytics or a form provider, review data handling and provide appropriate privacy information.
-
-## Files
-index.html: Home structure.
-services.html: Services structure.
-contact.html: Contact structure and inquiry fields.
-site-content.js: editable content/prices/details.
-site.js: rendering and inquiry logic.
-styles.css: colors and responsive layout.
-404.html: page-not-found screen.
-.nojekyll: compatibility file, harmless on Cloudflare.
-README.md: this guide.
-
-## Checks performed
-Both JavaScript files passed syntax checks. Internal links, content keys, duplicate HTML IDs, and ZIP integrity were checked. Automated browser testing could not run because the environment lacked a browser executable. Visual/mobile and email-app tests are still required. No live deployment, domain purchase, or email delivery was performed.
-
-## Official references
-- [GitHub Pages restrictions](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
-- [Cloudflare static HTML deployment](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/)
-- [Cloudflare custom domains](https://developers.cloudflare.com/pages/configuration/custom-domains/)
-- [Cloudflare static asset pricing](https://developers.cloudflare.com/pages/functions/pricing/)
+## Checks
+JavaScript syntax, internal links, image references and editable content keys are checked. No live GitHub changes or deployment are performed by this package. Review the design on your phone and desktop before launch.
