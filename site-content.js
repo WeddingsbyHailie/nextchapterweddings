@@ -8,7 +8,7 @@ window.SITE_CONTENT = {
   "packages": [
     {
       "name": "8-Hour Coordination",
-      "price": "$850",
+      "price": "$650",
       "description": "Thoughtful coordination for your ceremony and the key moments of your reception.",
       "features": [
         "One pre-wedding details meeting",
@@ -21,7 +21,7 @@ window.SITE_CONTENT = {
     },
     {
       "name": "12-Hour Coordination",
-      "price": "$1,250",
+      "price": "$950",
       "description": "Extended coverage from early setup through the evening celebrations.",
       "features": [
         "Everything in 8-Hour Coordination",

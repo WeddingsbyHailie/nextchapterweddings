@@ -261,3 +261,15 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-
  .services-editorial-heading h1 { font-size:clamp(2.8rem,11vw,4rem); }
  .services-hero { padding-block:2.5rem; }
 }
+
+/* Services hero: clean, balanced photo and text; no oversized title or floating panel. */
+.services-hero { background:#faf7f1; padding:clamp(2.5rem,4vw,4rem) 24px; }
+.services-hero .services-simple { width:min(1120px,100%); max-width:1120px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(28px,5vw,70px); align-items:center; }
+.services-simple-image img { width:100%; height:auto; aspect-ratio:1.23; object-fit:cover; display:block; }
+.services-simple-copy { max-width:470px; }
+.services-simple-copy .eyebrow { font-size:.72rem; color:#856b57; letter-spacing:.16em; }
+.services-simple-copy h1 { font-size:clamp(2.5rem,3.5vw,3.8rem); line-height:1.1; margin:.4em 0 .45em; }
+.services-simple-tagline { font-family:Georgia,serif; font-size:clamp(1.25rem,1.55vw,1.55rem); font-style:italic; line-height:1.4; }
+.services-simple-copy p:not(.eyebrow) { max-width:43ch; }
+.services-simple-copy .button { margin-top:.6rem; }
+@media(max-width:750px) { .services-hero .services-simple { grid-template-columns:1fr; gap:1.5rem; } .services-simple-image img { aspect-ratio:1.5; } .services-simple-copy { text-align:center; margin-inline:auto; } .services-simple-copy p { margin-inline:auto; } }
