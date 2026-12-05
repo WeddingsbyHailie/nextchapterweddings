@@ -209,3 +209,55 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-
 .services-two-cards .card { border-radius:0 0 50px 50px; }
 .services-two-cards .card .price { font-family:Georgia,serif; font-size:2rem; font-weight:normal; margin:.4rem 0; }
 @media(max-width:750px) { .services-editorial { grid-template-columns:1fr; gap:1.5rem; } .services-editorial-heading h1 { margin:.15em 0; } .services-editorial-figure img { aspect-ratio:1.35; } }
+
+/* Desktop-first sizing correction after review at normal 100% browser zoom. */
+@media(min-width:751px) {
+ .site-header .header-inner { padding-top:.25rem; padding-bottom:.65rem; }
+ .site-header .brand { width:clamp(245px,26vw,345px); }
+ .site-header nav { width:min(630px,100%); padding-top:.35rem; }
+ .site-header nav a { font-size:.78rem; min-height:35px; padding:.15rem 1.25rem; }
+ .home-hero { min-height:clamp(350px,37vw,570px); }
+ .hero-frame { padding:4rem 0 3rem; }
+ .hero-copy { width:min(100%,590px); }
+ .hero-copy h1 { font-size:clamp(2.7rem,3.7vw,4.05rem); }
+ .hero-copy p { font-size:clamp(1.05rem,1.3vw,1.35rem); }
+ .approach-section { padding-block:clamp(2.8rem,5vw,4.5rem); }
+ .approach-section .approach-inner { max-width:1160px; width:calc(100% - 80px); gap:clamp(24px,3.5vw,54px); }
+ .approach-section .approach-image { max-height:390px; }
+ .approach-section .approach-text h2 { font-size:clamp(2.2rem,3.3vw,3.3rem); }
+ .approach-section .approach-copy { font-size:clamp(1rem,1.12vw,1.15rem); }
+ .home-contact { padding-block:clamp(3rem,5vw,4.5rem); }
+ .home-contact .home-contact-inner { max-width:1120px; width:calc(100% - 80px); }
+ .home-contact-inner h2 { font-size:clamp(2.2rem,3.4vw,3.3rem); }
+ .home-contact .home-contact-inner p:not(.eyebrow) { font-size:clamp(1rem,1.12vw,1.15rem); }
+ .home-contact .contact-image { max-width:340px; }
+ .page-intro { padding-block:clamp(2.7rem,4vw,4rem); }
+ .page-intro h1 { font-size:clamp(2.7rem,4.1vw,4rem); }
+ .page-intro .lead { font-size:1.1rem; }
+ .services-hero { padding-block:clamp(2.5rem,4vw,4rem); }
+ .services-editorial { max-width:1080px; gap:clamp(24px,4vw,55px); }
+ .services-editorial-heading h1 { font-size:clamp(3rem,4.8vw,5rem); }
+ .services-editorial-subtitle { font-size:clamp(1.15rem,1.5vw,1.5rem); }
+ .services-editorial-figure img { max-height:390px; }
+ .services-offerings { padding-block:clamp(2.7rem,4vw,4rem); }
+ .services-offerings-inner { max-width:1030px; }
+ .services-two-cards .card { min-height:320px; padding:clamp(1.4rem,2.4vw,2.3rem); }
+ .services-two-cards .card h3 { font-size:clamp(1.8rem,2.5vw,2.5rem); }
+ .services-two-cards .card p,.services-two-cards .card li { font-size:1rem; }
+ .services-two-cards .card .price { font-size:1.7rem; }
+ .travel-policy { margin-top:3rem; }
+ .travel-policy h2 { font-size:2.6rem; }
+ .travel-policy p { font-size:1.1rem; }
+ .section { padding-block:clamp(2.5rem,4vw,4rem); }
+ .contact-layout { padding-block:clamp(2.5rem,4vw,4rem); }
+ .contact-layout h2,.about-story h2 { font-size:clamp(2rem,3vw,3rem); }
+}
+@media(max-width:750px) {
+ .site-header .brand { width:min(78vw,330px); }
+ .home-hero { min-height:27rem; }
+ .hero-copy h1 { font-size:clamp(2.2rem,8.5vw,3.2rem); }
+ .approach-section,.home-contact { padding-block:3rem; }
+ .approach-section .approach-text h2,.home-contact-inner h2 { font-size:clamp(2rem,8vw,2.8rem); }
+ .services-editorial-heading h1 { font-size:clamp(2.8rem,11vw,4rem); }
+ .services-hero { padding-block:2.5rem; }
+}
