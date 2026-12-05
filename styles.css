@@ -170,3 +170,27 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-
  .approach-section .approach-text { max-width:580px; }
  .home-contact .home-contact-inner { width:calc(100% - 36px); grid-template-columns:1fr; }
 }
+
+/* Editorial secondary text shared throughout the website */
+.hero-copy p { font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.3rem,2.1vw,1.85rem); line-height:1.4; letter-spacing:.005em; font-style:italic; max-width:30ch; margin:0 auto; }
+.approach-section .approach-copy,.home-contact .home-contact-inner p:not(.eyebrow),.page-intro .lead { font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.16rem,1.6vw,1.42rem); line-height:1.65; letter-spacing:0; }
+/* Services page follows supplied overlapping-card sketch */
+.services-hero { background:#faf7f1; padding:clamp(3rem,6vw,6rem) 24px clamp(4rem,7vw,7rem); }
+.services-hero-inner { max-width:1290px; margin:auto; display:grid; grid-template-columns:1.06fr .94fr; align-items:center; min-height:550px; }
+.services-hero-copy { position:relative; z-index:1; padding:2rem 0; }
+.services-hero-copy h1 { text-align:center; font-size:clamp(3.7rem,6vw,6rem); margin-bottom:1.5rem; }
+.services-overlap { position:relative; width:calc(100% + 90px); background:#eae0d3; border:1px solid #c9b9a6; padding:clamp(2rem,4vw,4rem); text-align:center; }
+.services-overlap p { font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.3rem,1.9vw,1.8rem); line-height:1.5; margin:0; }
+.services-overlap .services-tagline { font-size:clamp(1.5rem,2.5vw,2.4rem); font-style:italic; margin-bottom:1rem; }
+.services-hero-photo { width:100%; height:550px; object-fit:cover; }
+.services-offerings { background:#ece1d3; padding:clamp(3.5rem,7vw,6rem) 24px; }
+.services-offerings-inner { max-width:1180px; margin:auto; }
+.services-two-cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1.3rem,4vw,4rem); }
+.services-two-cards .card { min-height:390px; padding:clamp(1.5rem,3vw,3rem); border:0; border-radius:0 0 80px 80px; background:#faf7f1; }
+.services-two-cards .card h3 { font-size:clamp(2rem,3vw,3rem); }
+.services-two-cards .card p,.services-two-cards .card li { font-size:1.1rem; }
+.services-two-cards .card:nth-child(3) { grid-column:1/-1; max-width:540px; width:100%; justify-self:center; }
+.travel-policy { margin-top:clamp(3rem,6vw,6rem); max-width:800px; }
+.travel-policy h2 { font-size:clamp(2.5rem,4vw,4rem); }
+.travel-policy p { font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.2rem,1.6vw,1.4rem); line-height:1.6; }
+@media(max-width:750px) { .services-hero-inner { grid-template-columns:1fr; } .services-hero-copy { padding:0; } .services-overlap { width:100%; margin-bottom:-35px; } .services-hero-photo { height:430px; } .services-two-cards { grid-template-columns:1fr; } .services-two-cards .card:nth-child(3) { grid-column:auto; max-width:none; } }
