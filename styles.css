@@ -128,3 +128,10 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-
  .home-contact-inner { grid-template-columns:1fr; }
  .contact-image { max-width:330px; }
 }
+
+/* Sketch layout: photograph left, My Approach text right. */
+.approach-inner { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:clamp(2rem,6vw,5rem); max-width:1080px; }
+.approach-image { grid-column:1; grid-row:1; width:100%; height:clamp(350px,36vw,490px); aspect-ratio:auto; object-fit:cover; }
+.approach-text { grid-column:2; grid-row:1; text-align:center; }
+.approach-copy { margin:1.4rem auto 0; }
+@media(max-width:650px) { .approach-inner { grid-template-columns:1fr; gap:2rem; } .approach-image { grid-column:1; grid-row:1; height:auto; aspect-ratio:4/3; } .approach-text { grid-column:1; grid-row:2; } }
