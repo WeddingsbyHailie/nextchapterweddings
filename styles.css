@@ -273,3 +273,16 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-
 .services-simple-copy p:not(.eyebrow) { max-width:43ch; }
 .services-simple-copy .button { margin-top:.6rem; }
 @media(max-width:750px) { .services-hero .services-simple { grid-template-columns:1fr; gap:1.5rem; } .services-simple-image img { aspect-ratio:1.5; } .services-simple-copy { text-align:center; margin-inline:auto; } .services-simple-copy p { margin-inline:auto; } }
+
+/* Services: intentional restrained overlapping card and photograph. */
+.services-hero .services-overlap-layout { max-width:1140px; width:calc(100% - 24px); display:grid; grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr); align-items:center; padding-block:1.5rem; }
+.services-overlap-copy { position:relative; z-index:2; padding-block:1rem; }
+.services-overlap-copy > .eyebrow { color:#866c56; margin:0 0 .4rem 1.25rem; }
+.services-overlap-copy > h1 { font-size:clamp(2.9rem,4vw,4.4rem); margin:0 0 1.4rem 1.25rem; }
+.services-overlap-panel { width:calc(100% + 65px); position:relative; background:#eee4d8; border:1px solid #d7c7b6; padding:clamp(1.6rem,3vw,2.8rem); box-shadow:0 12px 32px rgba(58,41,29,.055); }
+.services-overlap-panel p { font-family:Georgia,serif; font-size:clamp(1.05rem,1.35vw,1.25rem); line-height:1.55; max-width:33ch; }
+.services-overlap-panel .services-overlap-tagline { font-size:clamp(1.4rem,1.8vw,1.8rem); font-style:italic; line-height:1.35; }
+.services-overlap-panel .button { margin-top:.5rem; }
+.services-overlap-visual { margin:0; }
+.services-overlap-visual img { width:100%; height:auto; aspect-ratio:1.13; object-fit:cover; }
+@media(max-width:750px) { .services-hero .services-overlap-layout { display:flex; flex-direction:column-reverse; width:100%; gap:0; } .services-overlap-visual { width:100%; } .services-overlap-visual img { aspect-ratio:1.5; } .services-overlap-copy { width:calc(100% - 28px); margin-top:-35px; } .services-overlap-copy > h1,.services-overlap-copy > .eyebrow { margin-left:0; text-align:center; } .services-overlap-panel { width:100%; } }
