@@ -144,3 +144,29 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-
 .approach-section .approach-copy { max-width:45ch; font-size:clamp(.95rem,1.15vw,1.06rem); line-height:1.85; margin:1.2rem auto 0; }
 .home-contact-inner { grid-template-columns:minmax(0,1fr) minmax(0,.78fr); }
 @media(max-width:700px) { .approach-section .approach-inner { display:flex; flex-direction:column; width:calc(100% - 36px); gap:2rem; } .approach-section .approach-image { width:100%; max-width:540px; aspect-ratio:4/3; } .approach-section .approach-text { max-width:540px; } .home-contact-inner { grid-template-columns:1fr; } }
+
+/* Header sizing and subtle dividers */
+.site-header .header-inner { padding-top:.8rem; padding-bottom:1.25rem; }
+.site-header .brand { width:clamp(300px,42vw,470px); }
+.site-header nav { width:min(740px,100%); padding-top:.85rem; gap:0; }
+.site-header nav a { font-size:clamp(.86rem,1.15vw,1rem); letter-spacing:.13em; padding:.3rem clamp(.8rem,2vw,1.8rem); position:relative; }
+.site-header nav a + a::before { content:""; position:absolute; left:0; height:1.1rem; top:50%; transform:translateY(-50%); border-left:1px solid #a9927c; }
+/* More horizontal room for the two principal homepage sections */
+.approach-section .approach-inner { width:min(1440px,calc(100% - 64px)); max-width:1440px; grid-template-columns:minmax(0,49%) minmax(0,1fr); gap:clamp(28px,4vw,70px); }
+.approach-section .approach-image { aspect-ratio:1.25; }
+.approach-section .approach-text { max-width:580px; }
+.approach-section .approach-copy { max-width:52ch; font-size:clamp(1.12rem,1.45vw,1.3rem); line-height:1.7; }
+.home-contact .home-contact-inner { width:min(1400px,calc(100% - 64px)); max-width:1400px; grid-template-columns:minmax(0,1fr) minmax(0,.85fr); gap:clamp(28px,5vw,90px); }
+.home-contact .home-contact-inner p:not(.eyebrow) { font-size:clamp(1.12rem,1.45vw,1.3rem); max-width:50ch; line-height:1.7; }
+.home-contact .contact-image { max-width:480px; }
+.hero-copy p,.page-intro .lead { font-size:clamp(1.16rem,1.65vw,1.4rem); }
+@media(max-width:700px) {
+ .site-header .brand { width:min(88vw,410px); }
+ .site-header nav { width:100%; flex-wrap:nowrap; justify-content:center; }
+ .site-header nav a { font-size:clamp(.69rem,2.8vw,.9rem); padding:.35rem clamp(.35rem,2.1vw,.8rem); letter-spacing:.04em; }
+ .site-header nav a + a::before { height:.85rem; }
+ .approach-section .approach-inner { width:calc(100% - 36px); display:flex; flex-direction:column; }
+ .approach-section .approach-image { width:100%; max-width:580px; aspect-ratio:4/3; }
+ .approach-section .approach-text { max-width:580px; }
+ .home-contact .home-contact-inner { width:calc(100% - 36px); grid-template-columns:1fr; }
+}
