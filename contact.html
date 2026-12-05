@@ -1,170 +1,136 @@
 <!DOCTYPE html>
+
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>
    Contact | The Next Chapter Weddings
   </title>
-  <meta content="Thoughtful wedding coordination for your next chapter." name="description"/>
-  <link href="styles.css" rel="stylesheet"/>
-  <script defer="" src="site-content.js">
-  </script>
-  <script defer="" src="site.js">
-  </script>
- </head>
- <body data-page="contact">
-  <a class="skip" href="#main">
+<meta content="Tell The Next Chapter Weddings about your date, venue, and wedding coordination needs." name="description"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="site-content.js">
+</script>
+<script defer="" src="site.js">
+</script>
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">
    Skip to content
   </a>
-  <header>
-   <div class="wrap header-inner">
-    <a class="brand" href="index.html">
-     <span data-text="businessName">
-     </span>
-     <small>
-      Wedding coordination
-     </small>
-    </a>
-    <nav aria-label="Main navigation">
-     <a data-page="home" href="index.html">
-      Home
-     </a>
-     <a data-page="services" href="services.html">
-      Services
-     </a>
-     <a data-page="about" href="about.html">
-      About
-     </a>
-     <a data-page="contact" href="contact.html">
-      Contact
-     </a>
-    </nav>
-   </div>
-  </header>
-  <main id="main">
-   <section class="wrap hero">
-    <div>
-     <p class="eyebrow">
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="index.html"><img alt="The Next Chapter Weddings home" height="311" src="images/logo.webp" width="900"/></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a aria-current="page" href="contact.html">Contact</a>
+<a href="about.html">About</a></nav>
+</div></header>
+<main id="main">
+<section class="page-intro">
+
+
+<div class="wrap page-intro-inner"><div>
+<p class="eyebrow">
       Let’s connect
      </p>
-     <h1>
+<h1>
       Your next chapter
 starts here.
      </h1>
-     <p class="lead" data-text="contactIntro">
-     </p>
-    </div>
-    <figure>
-     <img alt="Decorative wedding-inspired details in a warm neutral palette" class="photo" data-photo="contact"/>
-     <figcaption class="photo-note">
-      AI-generated inspiration image. Not a portfolio photograph.
-     </figcaption>
-    </figure>
-   </section>
-   <section class="wrap contact-layout">
-    <div>
-     <h2>
+<p class="lead" data-text="contactIntro">
+</p>
+</div></div></section>
+<section class="wrap contact-layout">
+<div>
+<h2>
       I’d love to hear your story.
      </h2>
-     <p data-text="serviceArea">
-     </p>
-     <p id="email-detail">
-     </p>
-     <p id="phone-detail">
-     </p>
-     <p id="instagram-detail">
-     </p>
-     <p class="note">
+
+<p id="email-detail">Online delivery is not set up yet.</p>
+<p id="phone-detail">
+</p>
+<p id="instagram-detail">
+</p>
+<p class="note">
       This form prepares an email draft. Nothing is sent or saved by this website. Review and send the draft from your email app.
      </p>
-    </div>
-    <form id="inquiry-form">
-     <div class="fields">
-      <div class="field">
-       <label for="name">
+</div>
+<form id="inquiry-form" method="post">
+<div class="fields">
+<div class="field">
+<label for="name">
         Your name *
        </label>
-       <input autocomplete="name" id="name" maxlength="100" name="name" required=""/>
-      </div>
-      <div class="field">
-       <label for="email">
+<input autocomplete="name" id="name" maxlength="100" name="name" required=""/>
+</div>
+<div class="field">
+<label for="email">
         Your email *
        </label>
-       <input autocomplete="email" id="email" maxlength="150" name="email" required="" type="email"/>
-      </div>
-      <div class="field">
-       <label for="date">
+<input autocomplete="email" id="email" maxlength="150" name="email" required="" type="email"/>
+</div>
+<div class="field">
+<label for="date">
         Wedding date
        </label>
-       <input id="date" name="date" type="date"/>
-      </div>
-      <div class="field">
-       <label for="venue">
+<input id="date" name="date" type="date"/>
+</div>
+<div class="field">
+<label for="venue">
         Venue or location
        </label>
-       <input id="venue" maxlength="150" name="venue"/>
-      </div>
-      <div class="field full">
-       <label for="service">
+<input id="venue" maxlength="150" name="venue"/>
+</div>
+<div class="field full">
+<label for="service">
         Service of interest
        </label>
-       <select id="service" name="service">
-        <option>
+<select id="service" name="service">
+<option>
          Not sure yet
         </option>
-       </select>
-      </div>
-      <div class="field full">
-       <label for="message">
+</select>
+</div>
+<div class="field full">
+<label for="message">
         Tell me about your celebration *
        </label>
-       <textarea id="message" maxlength="3000" name="message" required=""></textarea>
-      </div>
-     </div>
-     <div class="actions">
-      <button class="button" type="submit">
+<textarea id="message" maxlength="3000" name="message" required=""></textarea>
+</div>
+</div>
+<div class="actions">
+<button class="button" disabled="" type="submit">
        Prepare inquiry
       </button>
-     </div>
-     <p aria-live="polite" class="status" id="form-status" role="status">
-     </p>
-     <div hidden="" id="draft-panel">
-      <label for="draft">
+</div>
+<p aria-live="polite" class="status" id="form-status" role="status">
+</p>
+<div hidden="" id="draft-panel">
+<label for="draft">
        Your email draft
       </label>
-      <textarea id="draft" readonly=""></textarea>
-      <div class="actions">
-       <a class="button" id="open-email">
+<textarea id="draft" readonly=""></textarea>
+<div class="actions">
+<a class="button" id="open-email">
         Open email app
        </a>
-       <button class="button secondary" id="copy-draft" type="button">
+<button class="button secondary" id="copy-draft" type="button">
         Copy draft
        </button>
-      </div>
-     </div>
-    </form>
-   </section>
-  </main>
-  <footer>
-   <div class="wrap footer-inner">
-    <div>
-     <p data-text="businessName">
-     </p>
-     <p data-text="footerNote">
-     </p>
-    </div>
-    <p>
-     ©
-     <span id="year">
-     </span>
-     <span data-text="businessName">
-     </span>
-    </p>
-   </div>
-  </footer>
-  <noscript>
+</div>
+</div>
+</form>
+</section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner">
+<nav aria-label="Footer navigation"><a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+<a href="about.html">About</a></nav>
+<p>© <span id="year"></span> The Next Chapter Weddings</p>
+</div></footer>
+<noscript>
    Please enable JavaScript to view the editable content.
   </noscript>
- </body>
+</body>
 </html>
