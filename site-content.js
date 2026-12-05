@@ -7,38 +7,30 @@ window.SITE_CONTENT = {
   "servicesIntro": "Whether you need someone to run the wedding day or help tie up loose ends beforehand, there’s a level of coordination that can fit your plans.",
   "packages": [
     {
-      "name": "Wedding Day Coordination",
-      "price": "Request a quote",
-      "description": "Support bringing your plans together on the wedding day.",
+      "name": "8-Hour Coordination",
+      "price": "$850",
+      "description": "Thoughtful coordination for your ceremony and the key moments of your reception.",
       "features": [
+        "One pre-wedding details meeting",
         "Wedding-day timeline review",
-        "Vendor arrival coordination",
-        "Ceremony and reception coordination"
+        "Vendor arrival and schedule coordination",
+        "Ceremony and reception transitions",
+        "Up to 8 hours of on-site coverage"
       ],
-      "note": "Coverage is tailored to your timeline and venue."
+      "note": "Solo coordinator · 8 hours of wedding-day coverage"
     },
     {
-      "name": "Wedding Management",
-      "price": "Request a quote",
-      "description": "Extra support as your wedding approaches, with a thoughtful handoff of your plans.",
+      "name": "12-Hour Coordination",
+      "price": "$1,250",
+      "description": "Extended coverage from early setup through the evening celebrations.",
       "features": [
-        "Pre-wedding planning check-in",
-        "Detailed timeline preparation",
-        "Vendor detail confirmation",
-        "Wedding-day coordination"
+        "Everything in 8-Hour Coordination",
+        "Additional timeline and logistics review",
+        "Extended vendor and setup coordination",
+        "Support through later reception moments",
+        "Up to 12 hours of on-site coverage"
       ],
-      "note": "We’ll discuss when you’d like support to begin."
-    },
-    {
-      "name": "Custom Coordination",
-      "price": "Custom quote",
-      "description": "A tailored conversation about the support your celebration needs.",
-      "features": [
-        "A conversation about your priorities",
-        "A tailored coordination scope",
-        "Clearly outlined services and coverage"
-      ],
-      "note": "Availability and pricing depend on the agreed scope."
+      "note": "Solo coordinator · 12 hours of wedding-day coverage"
     }
   ],
   "about": {

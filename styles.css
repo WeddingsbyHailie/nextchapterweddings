@@ -194,3 +194,18 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-
 .travel-policy h2 { font-size:clamp(2.5rem,4vw,4rem); }
 .travel-policy p { font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.2rem,1.6vw,1.4rem); line-height:1.6; }
 @media(max-width:750px) { .services-hero-inner { grid-template-columns:1fr; } .services-hero-copy { padding:0; } .services-overlap { width:100%; margin-bottom:-35px; } .services-hero-photo { height:430px; } .services-two-cards { grid-template-columns:1fr; } .services-two-cards .card:nth-child(3) { grid-column:auto; max-width:none; } }
+
+/* Services: restrained editorial composition instead of a box overlapping the photograph. */
+.services-hero { padding:clamp(3rem,5vw,5rem) 24px clamp(3rem,6vw,5rem); background:#faf7f1; }
+.services-editorial { max-width:1320px; display:grid; grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr); gap:clamp(2rem,5vw,6rem); align-items:center; }
+.services-editorial-heading { padding:1rem 0; text-align:center; }
+.services-editorial-heading .eyebrow { color:#8c725c; }
+.services-editorial-heading h1 { font-size:clamp(4rem,7vw,7rem); margin:.3em 0; }
+.services-editorial-subtitle { font-family:Georgia,serif; font-style:italic; font-size:clamp(1.3rem,2vw,1.9rem); line-height:1.4; max-width:16ch; margin:0 auto; }
+.services-editorial-figure { margin:0; }
+.services-editorial-figure img { width:100%; height:auto; aspect-ratio:1.45; object-fit:cover; }
+.services-editorial-figure figcaption { font-family:Georgia,serif; font-size:1.1rem; font-style:italic; text-align:right; padding-top:1rem; }
+.services-two-cards .card:nth-child(3) { display:none; }
+.services-two-cards .card { border-radius:0 0 50px 50px; }
+.services-two-cards .card .price { font-family:Georgia,serif; font-size:2rem; font-weight:normal; margin:.4rem 0; }
+@media(max-width:750px) { .services-editorial { grid-template-columns:1fr; gap:1.5rem; } .services-editorial-heading h1 { margin:.15em 0; } .services-editorial-figure img { aspect-ratio:1.35; } }
